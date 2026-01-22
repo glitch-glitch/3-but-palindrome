@@ -1,4 +1,4 @@
-
+// from quicksilicons problem https://quicksilicon.in/course/rtl-design/module/3-bit-palindrome
 module palindrome3b (
   input   wire        clk,
   input   wire        reset,
